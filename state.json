@@ -1,5 +1,5 @@
 {
-  "last_health_check": "2026-12-28",
+  "last_health_check": "2026-12-29",
   "availability": {
     "MK2E4ZA/A:R409": false,
     "MK2E4ZA/A:R428": false,
@@ -50,5 +50,5 @@
     "MK2K4ZA/A:R485": false,
     "MK2K4ZA/A:R610": false
   },
-  "last_check": "2026-12-28T17:36:56.488180+08:00"
+  "last_check": "2026-12-29T04:42:32.779978+08:00"
 }
